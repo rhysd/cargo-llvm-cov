@@ -49,6 +49,8 @@ jobs:
             os: macos-14
           - target: x86_64-pc-windows-msvc
             os: windows-2022
+          - target: aarch64-pc-windows-msvc
+            os: windows-11-arm
           - target: x86_64-unknown-freebsd
           - target: universal-apple-darwin
             os: macos-14
